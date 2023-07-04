@@ -1,5 +1,3 @@
-# Installation
-
 1. Download the [latest release](https://github.com/bluekeyes/Fusion360-ExportCutlist/releases):<br><img width="600" alt="latest_release" src="https://github.com/bluekeyes/Fusion360-ExportCutlist/assets/1745813/5306d4cb-1bf2-489a-8c30-994a349afca5">
 2. Unzip the file on your computer
 3. In Fusion 360, open the "Scripts and Add-in" dialog under the "Add-ins" menu in the "Utilities" tab:<br><img width="600" alt="scripts_and_addins" src="https://github.com/bluekeyes/Fusion360-ExportCutlist/assets/1745813/792770ac-3ea1-4a7a-90ee-2fece296fc7a">
